@@ -52,7 +52,7 @@ function BoardMembers() {
     },
     {
       id: "09",
-      name: "Adnan Shah Maseeh",
+      name: "Adnan Sher Masih",
       designation: "Board Member",
       image: "/images/board-members/adnan-shah-maseeh.jpg",
     },
